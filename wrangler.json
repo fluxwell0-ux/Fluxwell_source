@@ -1,0 +1,48 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fluxwell-staging",
+  "main": "worker.ts",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "PUBLIC_APP_URL": "https://fluxwell-staging.fluxwell0.workers.dev",
+    "PLATFORM_ADMIN_EMAIL": "fluxwell0@gmail.com"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fluxwell-control-staging",
+      "database_id": "43d6d74c-1857-488d-9a61-355868e0336a",
+      "migrations_dir": "control"
+    },
+    {
+      "binding": "TENANT_ALPHA",
+      "database_name": "fluxwell-alpha-staging",
+      "database_id": "dcb844aa-88f1-461c-9810-a26bdeca854c",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "INSTITUTES",
+        "class_name": "Institute"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Institute"
+      ]
+    }
+  ]
+}

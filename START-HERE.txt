@@ -1,0 +1,15 @@
+FLUXWELL 2.0  /  PRIVATE PILOT  /  14 DEC 2026
+
+1. Extract into a NEW short Windows folder. Keep your previous project intact.
+2. Open the extracted Fluxwell folder. Double-click DEMO.cmd.
+   Use the Node 24 and pnpm 11.25.0 already installed. The first run needs internet
+   for package installation. No Google sign-in or Cloudflare update is needed.
+3. Wait for "Synthetic demonstration" and open http://127.0.0.1:4317
+   on that same computer. Use only fictional data. Open Learn, then Pulse.
+   Follow docs/FLUXWELL_2_DEMO.md. Press Ctrl+C in the terminal to discard the demo.
+
+UPDATE-STAGING.cmd is a DIFFERENT operation. It changes the existing remote
+staging databases and Worker. Read docs/FLUXWELL_2_DEPLOYMENT_GUIDE.md first.
+Do not run it to start the demo. Keep this package private.
+
+Status and exact remaining work are in docs/FLUXWELL_2_IMPLEMENTATION_STATUS.md.
