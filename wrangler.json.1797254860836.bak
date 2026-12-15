@@ -1,0 +1,13 @@
+{
+ "$schema":"node_modules/wrangler/config-schema.json",
+ "name":"fluxwell-staging",
+ "main":"worker.ts",
+ "compatibility_date":"2026-05-15",
+ "compatibility_flags":["nodejs_compat"],
+ "workers_dev":true,"preview_urls":false,
+ "vars":{"PUBLIC_APP_URL":"https://fluxwell-staging.example.invalid","PLATFORM_ADMIN_EMAIL":"fluxwell0@gmail.com"},
+ "d1_databases":[
+ {"binding":"DB","database_name":"fluxwell-control-staging","database_id":"00000000-0000-4000-8000-000000000001","migrations_dir":"control"},
+ {"binding":"TENANT_ALPHA","database_name":"fluxwell-alpha-staging","database_id":"00000000-0000-4000-8000-000000000002","migrations_dir":"drizzle"}],
+ "observability":{"enabled":false}
+}

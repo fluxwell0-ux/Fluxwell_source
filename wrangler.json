@@ -28,21 +28,5 @@
   ],
   "observability": {
     "enabled": false
-  },
-  "durable_objects": {
-    "bindings": [
-      {
-        "name": "INSTITUTES",
-        "class_name": "Institute"
-      }
-    ]
-  },
-  "migrations": [
-    {
-      "tag": "v1",
-      "new_sqlite_classes": [
-        "Institute"
-      ]
-    }
-  ]
+  }
 }

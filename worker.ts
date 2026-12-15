@@ -44,4 +44,3 @@ export default {
     return output;
   },
 };
-export { Institute } from './lib/institute';
